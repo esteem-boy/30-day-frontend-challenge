@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <header>
+        <h1>Day - 06 Task: Forms</h1>
+    </header>
+    <main>
+        <h2>Please fill in your details.</h2>
+        <p><strong>All field with the asterisk (*) is required</strong></p>
+        <form action="#" id="theForm" method="POST">
+            <fieldset>
+                <legend>Student Details</legend>
+                <label for="fullName">Full Name *</label><br>
+                <input type="text" name="fullName" id="fullName" placeholder="Example: Bawa, Abdul Silas" required><br><br>
+                <label for="emailAdd">Your Email Address *</label><br>
+                <input type="email" name="emailAdd" id="emailAdd" placeholder="example@example.com" required>
+            </fieldset>
+            <fieldset>
+                <legend>Account Details</legend>
+                <label for="password">Set Yourn Password *</label><br>
+                <input type="password" name="password" id="password" placeholder="Your Password" required><br><br>
+                <label for="dob">Date of Birth *</label>
+                <input type="date" name="dob" id="dob" required><br><br>
+                <label for="gender">Select Your Gender</label><br>
+                <input type="radio" name="gender" id="male" value="Male">Male<br>
+                <input type="radio" name="gender" id="female" value="Female">Female<br>
+                <input type="radio" name="gender" id="others" value="Others">Others<br>
+            </fieldset>
+            <fieldset>
+                <legend>Other Details</legend>
+                <label for="courses">Courses *</label><br>
+                <select name="courses" id="courses" required>
+                    <option value="select">Select</option>
+                    <option value="html">Hyper-Text Markup Language - HTML</option>
+                    <option value="css">Cascading Stye Sheet - CSS</option>
+                    <option value="js">JavaScript</option>
+                </select><br><br>
+                <input type="checkbox" name="interests" id="interests" value="Interests">Interests<br><br>
+                <label for="message">Leave a Comment</label><br>
+                <textarea name="message" id="message" placeholder="Please type your comment here" cols="35" rows="7"></textarea>
+            </fieldset>
+            <button type="submit" id="theForm">Submit</button>
+            <button type="reset" id="theForm">Clear Form</button>
+        </form>
+    </main>
+    <footer>
+        &COPY; 2026, Bawa Abdul Silas. All Right Reserved.
+        <nav aria-label="footer">
+            <a href="terms">Terms and Conditions</a> | 
+            <a href="privavy">Privacy Policy</a>
+        </nav>
+    </footer>
+</body>
+</html>
