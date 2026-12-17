@@ -1,0 +1,25 @@
+.color_blue {
+    color: darkblue;
+}
+
+.color_grey {
+    color: gray;
+}
+
+.header_style {
+    text-align: center;
+}
+
+#proSummary, #skills, #proExperience {
+    text-align: justify;
+}
+
+img {
+    float: left;
+}
+
+#submit {
+    color: chartreuse;
+    background-color: green;
+    border-color: green;
+}

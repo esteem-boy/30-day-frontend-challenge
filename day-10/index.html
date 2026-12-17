@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <link rel="icon" href="./images/Esteem_NATURAL_HONEY_a_favicon.jpg" type="image/jpg-icon">
+    <meta name="description" content="Building Resume using HTML">
+    <meta name="author" content="Bawa Abdul Silas">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="main-navigation">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="./pages/experience.html">Professional Experience</a></li>
+                <li><a href="./pages/education.html">Education and Others</a></li>
+            </ul>
+            <hr>
+        </nav>
+        <section id="headingCont">
+            <figure>
+                <figcaption>Profile Picture</figcaption>
+                <img src="./images/Silas_PP.jpg" alt="My Profile Picture"   width="100" height="100">
+            </figure>
+            <h1 class="header_style">BAWA ABDUL SILAS</h1>
+            <p class="header_style">bawaabdulsilas@gmail.com | +2349074543989 | Ijebu-Ode, Ogun State - Nigeria</p>
+        </section>
+    </header>
+    <main>
+        <section id="professionalSummary">
+            <h2 class="color_blue">PROFESSIONAL SUMMARY</h2>
+            <hr>
+            <p>
+                Detail-oriented Mechanical Engineer with over 7 years of experience across manufacturing, 
+                construction, and plant maintenance operations. Specializes in technical troubleshooting, 
+                mechatronics automation, hydraulic systems, and robust safety compliance frameworks. Proven 
+                track record in optimizing equipment reliability, executing precision routine maintenance, and 
+                minimizing operational disruptions to consistently achieve heavy production targets.
+            </p>
+            <p>
+                Few months ago, I transition into tech to study Software Development. So I enrolled to TS Academy 
+                and the journey has been easy, especially considering the fact that I have no prior tech experience. 
+                However, I am determine to not only learn the syntaxs of this great skill but to become a <strong>Wizard</strong> 
+                at it. Even though writing my CV might not be my first project, it is indeed my first biggest challenge of this 
+                magnitude.
+            </p>
+        </section>
+        <section id="coreSkills">
+            <h2 class="color_blue">CORE COMPETENCIES & SKILLS</h2>
+            <hr>
+            <ul>
+                <li>
+                    <strong>Core Technical Skills:</strong>
+                        Mechatronics, Industrial Automation Protocols (Ethernet, Profibus), 
+                        Hydraulic Systems, Systems Troubleshooting, Machine Diagnostics, Equipment Calibration, 
+                        Automotive Systems Engineering.
+                </li><br>
+                <li>
+                    <strong>Maintenance & Operations: </strong>
+                    Preventive & Corrective Maintenance, Total Productive 
+                    Maintenance (TPM), Engine & Transmission Overhauling, System Monitoring, Precision 
+                    Mechanical Fabrication & Assembly.
+                </li><br>
+                <li>
+                    <strong>Safety & Compliance: </strong>
+                    Lockout/Tagout/Tryout (LOTOTO), Health, Safety & Environment (HSE 
+                    Frameworks), Safety Audits & Compliance, Risk Management, Technical Documentation & 
+                    Reporting.
+                </li><br>
+                <li>
+                    <strong>Professional Attributes: </strong>
+                    Problem Solving, Analytical Thinking, Cross-Functional Team 
+                    Collaboration, Technical Communication, Time Management & Project Organization, Internet 
+                    Research.
+                </li>
+            </ul>
+            <hr>
+        </section>
+
+        <!-- End of Core Competencies and Skills -->
+
+        <aside>
+            <p>Want to learn how to Audio to your website? Follow the simple steps below</p>
+            <fieldset>
+                <legend>Adding Audio</legend>
+                <h3>How to add an audio</h3>
+                <ol>
+                    <li>Open your text editor. E.g VSCode</li>
+                    <li>Create your <strong>HTML</strong> file</li>
+                    <li>Save it with a <strong>.html or .htm</strong> extension</li>
+                    <li>The add the following <strong>Tags</strong>
+                        <ul>
+                            <li>Add the <strong>&lt;audio&gt;</strong> tag</li>
+                            <li>Add the <strong>controls</strong> attribute</li>
+                            <li>Depending on how many format of the audio you have...</li>
+                            <li>Add the <strong>source</strong> tag if more than one(1)</li>
+                            <li>Add the <strong>src</strong> attribute which is the correct path to the file</li>
+                            <li>Add the <strong>type</strong> attribute which describs the format of the file</li>
+                            <li>Finally, add a message to your website users incase they can't play your audio</li>
+                        </ul>
+                    </li>
+                </ol>
+                <audio controls>
+                    <source src="./media/Recording_(2).m4a" type="audio/m4a">
+                    <source src="./media/Adobe-Express-Recording_(2).mp3" type="audio/mp3">
+                    Your browser does not support this media format. Try updating your browser or using a different browser
+                </audio>
+            </fieldset>
+        </aside>
+
+        <!--Contact form code begins here -->
+
+        <section id="theForm">
+            <h3>The Contact form</h3>
+            <p><em>Want to contact me? Please fill the form below and I'll respond by emailing you back as soon as possible. Thank you.</em></p>
+            <form action="#" method="post" id="contactForm">
+                <fieldset>
+                    <legend>Contact Form</legend>
+                    <label for="fullName">Full Name</label>
+                    <input type="text" name="fullName" id="fullName" placeholder="Bawa Abdul Silas" required><br><br>
+                    <label for="emailAddress">Your Email Address</label>
+                    <input type="email" name="*emailAddress" id="emailAddress" placeholder="example@example.com" required><br><br>
+                    <label for="phoneNum">Your Phone Number</label>
+                    <input type="tel" name="phoneNum" id="phoneNum" placeholder="+234907..." required><br><br>
+                    <label for="message">Message</label><br>
+                    <textarea name="message" id="message" required cols="40" rows="7" placeholder="Please type your message here!"></textarea><br><br>
+                    <button type="submit" id="submit">Submit&rarr;</button>
+                </fieldset>
+            </form>
+        </section>
+    </main><br>
+    <footer>
+        <nav aria-label="footer-navigation">
+            <a href="./pages/experience.html">Next Page&gt;</a><br><br>
+            &COPY; 2026, Bawa Abdul Silas. All Right Reserved.
+            <ul>
+                <li>Email us at <a href="emailto:bawaabdulsilas@gmail.com">Support</a></li>
+                <li> Give us a direct <a href="tel:+2349074543989">Call.</a> <em>Charges may apply</em></li>
+                <li>Please read our <a href="/terms">Terms and Conditions</a><em> Apply</em></li>
+                <li>Read our <a href="/privacy"> Privacy Policy</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
