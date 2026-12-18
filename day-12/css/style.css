@@ -1,0 +1,35 @@
+.color_blue {
+    color: darkblue;
+    font-family: metal mania, 'Courier New', Courier, monospace, sans-serif;
+
+}
+
+.color_grey {
+    color: gray;
+}
+
+.header_style {
+    text-align: center;
+    font-family: metal mania, 'Courier New', Courier, monospace, sans-serif;
+}
+
+.second_header_style {
+    text-align: center;
+}
+
+#proSummary, #skills, #proExperience {
+    text-align: justify;
+}
+
+img {
+    float: left;
+}
+
+#submit {
+    color: chartreuse;
+    background-color: green;
+    border-color: green;
+}
+.color_dont_know {
+    background-color: rgb(194, 227, 194);
+}
