@@ -1,7 +1,6 @@
 .color_blue {
     color: darkblue;
     font-family: metal mania, 'Courier New', Courier, monospace, sans-serif;
-
 }
 
 .color_grey {
@@ -15,6 +14,10 @@
 
 .second_header_style {
     text-align: center;
+}
+
+.footer-style {
+    background-color: color-mix(in srgb, gray 70%, rgb(198, 227, 198) 30%);
 }
 
 #proSummary, #skills, #proExperience {
@@ -32,4 +35,18 @@ img {
 }
 .color_dont_know {
     background-color: rgb(194, 227, 194);
+}
+
+.fancy-button {
+    background: darkgreen;
+    color: white;
+    border: 0;
+    padding: 12px 24px;
+    border-radius: 6px;
+    transition: 0.4ms;
+    box-shadow: darkgreen;
+}
+
+.fancy-button:hover {
+    box-shadow: 0 0 16px #4da3ff;
 }
