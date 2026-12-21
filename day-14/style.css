@@ -1,0 +1,32 @@
+body {
+    border: 10px solid black;
+    margin: 0px;
+}
+
+.card {
+    background-color: gray;
+    border: 1px solid black;
+    width: 330px;
+    height: 800px;
+    color: black;
+    position: fixed;
+}
+
+.inner-box1 {
+    background-color: green;
+    width: 150px;
+    height: 150px;
+    position: static;
+}
+
+.inner-box2 {
+    background-color: goldenrod;
+    width: 200px;
+    height: 200px;
+}
+
+.inner-box3 {
+    background-color: blueviolet;
+    width: 200px;
+    height: 200px;
+}
