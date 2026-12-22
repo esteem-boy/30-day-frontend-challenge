@@ -13,3 +13,7 @@ img {
 .gallery .feature {
     grid-column: span 2;
 }
+
+h1 {
+    text-align: center;
+}
