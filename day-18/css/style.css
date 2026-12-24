@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+.color_blue {
+    color: darkblue;
+    font-family: metal mania, 'Courier New', Courier, monospace, sans-serif;
+}
+
+.color_grey {
+    color: gray;
+}
+
+.header_style {
+    text-align: center;
+    font-family: metal mania, 'Courier New', Courier, monospace, sans-serif;
+}
+
+.second_header_style {
+    text-align: center;
+}
+
+.footer-style {
+    background-color: color-mix(in srgb, gray 70%, rgb(198, 227, 198) 30%);
+}
+
+#proSummary, #skills, #proExperience {
+    text-align: justify;
+}
+
+img {
+    float: left;
+}
+    
+.color_dont_know {
+    background-color: rgb(194, 227, 194);
+}
+
+/*
+.fancy-button {
+    background: darkgreen;
+    color: white;
+    border: 0;
+    padding: 12px 24px;
+    border-radius: 6px;
+    transition: 0.4ms;
+    box-shadow: darkgreen;
+}
+
+.fancy-button:hover {
+    box-shadow: 0 0 16px #4da3ff;
+}
+*/
+
+.main-nav ul {
+    font-size: 1.2em;
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+}
+
+#lists1 {
+    align-self: flex-start;
+}
+
+:root {
+    --primary: #11c675f7;
+    --accent: #ffd52e;
+    --text: #1a1a1a;
+}
+
+.fancy-button {
+    background: var(--primary);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.fancy-button:hover {
+    background-color: #0fa05ff7;
+    transform: translateY(-2px);
+}
+
+.fancy-button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+a:hover {
+    transform: translateY(-2px);
+    color: #de1616f7;
+}
