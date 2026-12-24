@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 .color_blue {
     color: darkblue;
     font-family: metal mania, 'Courier New', Courier, monospace, sans-serif;
